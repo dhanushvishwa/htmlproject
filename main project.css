@@ -1,0 +1,333 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+      font-family: "Parisienne", cursive;
+    color: #000;
+    
+}
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=BBH+Sans+Hegarty&family=Bebas+Neue&family=Dosis:wght@200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Parisienne&display=swap');
+
+body{
+    height: 100vh;
+    width: 100%;
+   
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    }
+    nav a{
+        text-decoration: none;
+        padding: 10px;
+        font-size: 20px;
+        animation: nav 2s ease-in-out;
+        color:#de1e1e;
+         font-family: "Parisienne", cursive;
+    }
+    @keyframes nav{
+        0%{
+          transform: translateY(-100%);
+        }
+    }
+    a img{
+        height: 100px;
+        width: 170px;
+        border-radius: 50%;
+    }
+nav a:hover{
+       color: aqua;
+       font-size: 30px;
+}
+option{
+    background-color: green;
+}
+.overall{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+          grid-template-rows:repeat(auto-fit,minmax(250px,1fr)) ;
+          gap: 20px;
+          font-family: "Inter", sans-serif;
+}
+.box1 button{
+    font-size: 2em;
+    width: 100%;
+    border-radius: 10px;
+    background-clip: text;
+    padding: 20px;
+    
+}
+button a{text-decoration: none;
+    color: #230289;
+}
+.box1{
+    margin: 10px;
+}
+.box1 img{
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    margin-top: 20px;
+    padding: 10px;
+    margin-left: 20px;
+}
+.box p{
+    text-align: center;
+}
+h1{
+    font-size: 2.5em;
+    padding: 20px;
+    color: orange;
+}
+.box4 img,.box2 img{
+    height:60%;
+    width:60%;
+    margin-left: 20px;
+}
+.box5 button,.box3 button{
+    font-size: 1.5em;
+    border-radius: 15px;
+    background-clip: text;
+    width: 100%;
+    color: rgb(25, 195, 13);
+   
+}
+button span{
+    display: block;
+    color: aqua;
+    }
+.box3 h2{
+    font-size: 2em;
+    text-align: center;
+    margin-top: 60px;
+    color: blue;
+}
+h2~button{
+    padding: 10px;
+    margin: 10px;
+}
+.box1 button:hover,.box3 button:hover{
+    background: linear-gradient(#3d3d3f,#2b2823,#403f3f,#4b4b4b);
+    border-radius: 30px;
+}
+.box5 h2{
+    font-size: 2.3em;
+    text-align: center;
+}
+.box5 p{
+    font-size: 1.5em;
+    text-align: justify;
+    width: 100%;
+    color: #230289;
+}
+.box5 h6{
+    font-size: 4em;
+    text-align: center;
+    color: red;
+}
+
+button a{
+    color:greenyellow;
+}
+.searchbar{
+    width: 100%;
+   padding-left: 50%;
+   color: #de1e1e;
+}
+form{
+    position: relative;
+    top: 50px;
+    left: 50px;
+    transform: translate(-50%,-50%);
+    transition: all 1s;
+    width: 50px;
+    height: 50px;
+    background: white;
+    box-sizing: border-box;
+    border-radius: 25px;
+    border: 4px solid rgb(189, 161, 161);
+    padding: 5px;
+}
+input{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 42.5px;
+    line-height: 30px;
+    outline: 0;
+    border: 0;
+    display: none;
+    font-size: 1em;
+    border-radius: 20px;
+    padding: 0 20px;
+}
+.fa{
+    box-sizing: border-box;
+    padding: 10px;
+    width: 42.5px;
+    height: 42.5px;
+    position: absolute;
+    top: 0;
+    right:0;
+    border-radius: 50%;
+    color: #2c098c0f;
+    text-align: center;
+    font-size: 1.2em;
+    transition: all 1s;
+}
+form:hover{
+    width: 300px;
+    cursor: pointer;
+    color: #230289;
+}
+form:hover input{
+    display: block;
+}
+form:hover .fa{
+    background: #230289;
+    color:rgb(187, 9, 9)
+}
+ .box{
+           
+          width: 90%;
+          display: flex;
+          margin: auto;
+          overflow-x: auto;
+          gap: 1em;
+          color: white;
+    }
+    .group{
+        display: flex;
+        gap: 1em;
+        justify-content: center;
+        align-items: center;
+        animation: spin 20s infinite linear;
+       
+    }
+    .card{
+        flex: 0 0 5em;
+        height: 1.5em;
+        padding: px;
+       
+        font-size: 3rem;
+        border-radius: .2em;
+        text-align: center;
+        align-content: center;
+       
+    }
+      .box::-webkit-scrollbar{display: none;}
+    @keyframes spin{
+        from{translate: 0;}
+        to{translate: -100%;}
+        
+    }
+    .card{
+        font-size: 1.5em;
+        padding: 5px;
+    }
+    .group1{
+        display: flex;
+        gap: 1em;
+        justify-content: center;
+        align-items: center;
+        animation: spinner 20s infinite linear;
+    }
+    @keyframes spinner{
+         from{translate: -200%;}
+        to{translate: 100%;}
+    }
+    .foot{
+       display: grid;
+     grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+     gap: 20px;
+      
+    }
+    footer h2, footer h3{
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        font-size: 2.5rem;
+
+    }
+.foot1,.foot2,.foot3,.foot4{
+    margin-left: 20px;
+}
+.foot5 img{
+    width:120px ;
+    height:70px ;
+    padding: 10px;
+    border-radius: 30px;
+}
+.foot5 img:hover{
+    font-size: 70px;
+    background-color: #7e1313;
+}
+.last p{
+    color: white;
+    background: #000;
+    margin-top: 20px;
+    text-align: justify;
+    }
+ sup{
+    color:blue;
+ }
+ h4{
+    color: #bf0606;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+}
+.car img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    box-shadow: 10px 15px 20px rgb(60, 78, 78);
+    
+}
+ .scroll{
+           
+          width: 98%;
+          height: 25%;
+          display: flex;
+          margin:50px 0px 50px 20px ;
+          overflow-x: auto;
+          padding: 0;
+       
+          
+    }
+    .same{
+        display: flex;
+        padding: 20px;
+        justify-content: center;
+        align-items: center;
+        animation: scroll 20s infinite linear;
+       
+    }
+    .car{
+        
+        
+        font-size: 3rem;
+        border-radius: .2em;
+        text-align: center;
+        align-content: center;
+       
+    }
+      .scroll::-webkit-scrollbar{display: none;}
+    @keyframes scroll{
+        from{translate: 0;}
+        to{translate: -100%;}
+    }
+    .para span{
+        color:blue;
+        font-size: 20px;
+        
+    }
+.para p{
+    text-align: center;
+}

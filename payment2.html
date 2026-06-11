@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #b1aeae;
+    }
+
+    .container {
+      text-align: center;
+      background: #a19a9a;
+      padding: 40px 30px;
+      border-radius: 25px;
+      width: 320px;
+      box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+    }
+
+    .right {
+      width: 80px;
+      height: 80px;
+      background-color: #08843c;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 20px;
+      animation: spin 2s infinite linear;
+    }
+    @keyframes spin{
+        0%{
+         rotate: calc(360deg);
+        }
+        100%{
+        rotate: calc(0deg);
+        }
+    }
+    .right::before {
+      content: '✔';
+      color: #e3dcdc;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 22px;
+      color: #000;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="right"></div>
+    <h2>  Order placed for</h2>
+    <h3>Work</h3>
+    <p>
+      Next Zone, J P Nagar, Perumanallur,<br/>
+     Tamil Nadu 641666, India
+    </p>
+  </div>
+
+
+</body>
+</html>

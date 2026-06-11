@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bank Payment Selection</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=BBH+Sans+Hegarty&family=Bebas+Neue&family=Dosis:wght@200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Parisienne&display=swap');
+
+    body {
+      
+      background: #fafafa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: "Inter", sans-serif;
+    }
+    
+
+    .payment-box {
+      background: #fff;
+      width: 350px;
+      border-radius: 10px;
+      box-shadow: -35px -1px 303px 200px rgba(0,0,0,0.4);
+     -webkit-box-shadow: -35px -1px 303px 200px rgba(0,0,0,0.4);
+     -moz-box-shadow: -35px -1px 303px 200px rgba(0,0,0,0.4);
+      padding: 20px;
+    }
+
+    .bank-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 2px solid #ebd4d4;
+      border-radius: 16px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      border-radius: 20px;
+    }
+
+    .bank-option:hover {
+      border-color: #999;
+    }
+
+    .bank-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bank-name {
+      font-size: 15px;
+      color: #130b0b;
+    }
+
+    input[type="radio"] {
+      accent-color: #007aff;
+      width: 16px;
+      height: 16px;
+    }
+    label {
+      width: 100%;
+      display: block;
+    }
+    .button{
+        background:blue;
+        border-radius: 30px;
+        padding: 10px;
+       color: white;
+
+    }
+    .pay{
+        border: 1px solid gray;
+        box-shadow: -35px -1px 303px 200px rgba(0,0,0,0.4);
+       -webkit-box-shadow: -35px -1px 303px 200px rgba(0,0,0,0.4);
+       -moz-box-shadow: -35px -1px 303px 200px rgba(0,0,0,0.4);
+        border-radius: 20px;
+        cursor: pointer;
+        margin-left: 10px;
+        
+    }
+    h1{
+        text-align: center;
+
+    }
+    h5{
+        color:rgb(3, 3, 85);
+        text-align: center;
+    }
+    h5 span{
+        color: green;
+    }
+    a{
+        text-decoration: none;
+    }
+    .order{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+  
+        
+    
+  </style>
+</head>
+<body>
+  <div class="payment-box">
+    <label>
+      <input type="radio" name="bank" />
+      <div class="bank-option">
+        <div class="bank-left">
+                <span class="bank-name">State Bank of India</span>
+        </div>
+      </div>
+    </label>
+
+    <label>
+      <input type="radio" name="bank" />
+      <div class="bank-option">
+        <div class="bank-left">
+          <span class="bank-name">HDFC Bank</span>
+        </div>
+      </div>
+    </label>
+
+    <label>
+      <input type="radio" name="bank" checked />
+      <div class="bank-option">
+        <div class="bank-left">
+    
+          <span class="bank-name">ICICI Bank</span>
+        </div>
+      </div>
+    </label>
+
+    <label>
+      <input type="radio" name="bank" />
+      <div class="bank-option">
+        <div class="bank-left">
+          <span class="bank-name">Kotak Mahindra Bank</span>
+        </div>
+      </div>
+    </label>
+
+    <label>
+      <input type="radio" name="bank" />
+      <div class="bank-option">
+        <div class="bank-left">
+          <span class="bank-name">Axis Bank</span>
+        </div>
+      </div>
+    </label>
+
+    <label>
+      <input type="radio" name="bank" />
+      <div class="bank-option">
+        <div class="bank-left">
+          <span class="bank-name">Federal Bank</span>
+        </div>
+      </div>
+    </label>
+
+    <label>
+      <input type="radio" name="bank" />
+      <div class="bank-option">
+        <div class="bank-left">
+          <span class="bank-name">Indian Overseas Bank</span>
+        </div>
+      </div>
+    </label>
+  </div>
+  <div class="pay">
+    <h1> PRICE DETAILS </h1>
+    <div>
+        <h5>Price <span>&#8377 250</span></h5>
+        <h5>Discount<span>&#8377 -50</span></h5>
+
+    </div>
+    <div class="order">
+  <a href="./payment2.html"><button class="button">Pay ₹200</button></a>
+  </div>
+   </div>
+</body>
+</html>
+
+</body>
+</html>
